@@ -5,12 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Volunteer English-to-Japanese game localization by deGron.">
   <title>deGron — Japanese Game Localization</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#edf0ea">
+  <link rel="canonical" href="https://degronn.github.io/">
+  <link rel="alternate" hreflang="en" href="https://degronn.github.io/">
+  <link rel="alternate" hreflang="ja" href="https://degronn.github.io/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://degronn.github.io/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="deGron">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:title" content="deGron — Japanese Game Localization">
+  <meta property="og:description" content="Volunteer English-to-Japanese game localization by deGron.">
+  <meta property="og:url" content="https://degronn.github.io/">
+  <meta property="og:image" content="https://degronn.github.io/image/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="deGron profile image">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@deGron_">
+  <link rel="preload" href="fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="lang-banner.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="lang-banner" data-show-for="ja" lang="ja" hidden>
+    <p>日本語化MODを探している方へ：<a href="ja/" hreflang="ja">日本語のページはこちら →</a></p>
+    <button type="button" class="lang-banner-close" aria-label="閉じる">×</button>
+  </div>
   <header class="site-header">
     <div class="site-header-inner">
       <a class="brand" href="#about">deGron</a>
@@ -18,24 +43,24 @@
         <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#developers">For Developers</a>
-        <a href="#volunteer">Volunteer</a>
         <a href="#contact">Contact</a>
+        <a class="lang-switch" href="ja/" hreflang="ja" lang="ja">日本語</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="section intro" id="about">
       <div class="section-kicker">About</div>
       <div class="content-wide">
         <div class="intro-identity">
-          <img class="profile-image" src="image/deGron.png" alt="deGron profile image">
+          <img class="profile-image" src="image/deGron.webp" alt="deGron profile image" width="104" height="104">
           <h1>deGron</h1>
         </div>
-        <p class="lead">I am a native Japanese speaker working on English-to-Japanese game localization.</p>
+        <p class="lead">I'm a native Japanese speaker working on English-to-Japanese game localization.</p>
         <p>
-          I work on Japanese localization as a volunteer to help indie games reach Japanese players,
-          especially games that are not yet available in Japanese.
+          I volunteer to help indie games reach Japanese players,
+          especially games that aren't yet available in Japanese.
         </p>
         <p>
           Rather than simply replacing English text with Japanese, I focus on making the localization
@@ -52,95 +77,78 @@
 
         <div class="project-list">
           <div class="project-group project-group-official">
-            <h3 class="project-group-title">Official Localization</h3>
+            <h3 class="project-group-title">Official Work</h3>
             <article class="project-card official">
               <a class="project-image" href="https://store.steampowered.com/app/2680680/outside_the_door/" target="_blank" rel="noreferrer" aria-label="Open Outside the Door on Steam">
-                <img src="image/outside-the-door.jpg" alt="Outside the Door game artwork">
+                <img src="image/outside-the-door.jpg" alt="Outside the Door game artwork" width="616" height="353" loading="lazy" decoding="async">
               </a>
-              <h3>Outside the Door</h3>
+              <h4>Outside the Door</h4>
               <div class="project-topline">
-                <span class="status">Official</span>
-                <span class="language">English → Japanese</span>
+                <span class="status">Translation · Implementation</span>
               </div>
-              <p>
-                Originally created as an unofficial Japanese localization mod, then adopted by the developer
-                and included as the game's official Japanese localization.
-              </p>
+              <p>Started as a fan mod and was later adopted by the developer as the official Japanese localization.</p>
+              <div class="project-links">
+                <a href="https://store.steampowered.com/app/2680680/outside_the_door/" target="_blank" rel="noreferrer">Steam ↗</a>
+              </div>
             </article>
             <article class="project-card official">
               <a class="project-image" href="https://store.steampowered.com/app/4339210/Dreamsend_Wintersong/" target="_blank" rel="noreferrer" aria-label="Open Dreamsend: Wintersong on Steam">
-                <img src="image/dreamsend-wintersong.jpg" alt="Dreamsend: Wintersong game artwork">
+                <img src="image/dreamsend-wintersong.jpg" alt="Dreamsend: Wintersong game artwork" width="616" height="353" loading="lazy" decoding="async">
               </a>
-              <h3>Dreamsend: Wintersong</h3>
+              <h4>Dreamsend: Wintersong</h4>
               <div class="project-topline">
-                <span class="status">Japanese Store Page</span>
-                <span class="language">English → Japanese</span>
+                <span class="status">Store Page Proofreading</span>
               </div>
-              <p>Reviewed and proofread the Japanese Steam store page.</p>
+              <p>Proofread the Japanese Steam store page.</p>
+              <div class="project-links">
+                <a href="https://store.steampowered.com/app/4339210/Dreamsend_Wintersong/" target="_blank" rel="noreferrer">Steam ↗</a>
+              </div>
             </article>
           </div>
 
           <div class="project-group project-group-unofficial">
             <h3 class="project-group-title">Unofficial Localization Mods</h3>
+            <p class="disclaimer">These are unofficial, fan-made mods and are not affiliated with the games' developers.</p>
             <article class="project-card unofficial">
-            <a class="project-image" href="https://store.steampowered.com/app/2739630/of_the_Devil/" target="_blank" rel="noreferrer" aria-label="Open of the Devil on Steam">
-              <img src="image/of-the-devil.jpg" alt="of the Devil game artwork">
-            </a>
-            <h3>of the Devil</h3>
-            <div class="project-topline">
-              <span class="status">Unofficial Mod</span>
-              <span class="language">English → Japanese</span>
-            </div>
-            <p>
-              Handled translation, terminology management, and the implementation and adjustment of Japanese text in-game.
-              The project also includes scripts and other work needed to implement the Japanese localization. Completed.
-            </p>
-            <p class="disclaimer">
-              This is an unofficial, fan-made localization mod and is not an official Japanese localization by the game's developer.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/deGronn/of-the-devil-jp" target="_blank" rel="noreferrer">Localization Project ↗</a>
-            </div>
+              <a class="project-image" href="https://store.steampowered.com/app/2739630/of_the_Devil/" target="_blank" rel="noreferrer" aria-label="Open of the Devil on Steam">
+                <img src="image/of-the-devil.jpg" alt="of the Devil game artwork" width="616" height="353" loading="lazy" decoding="async">
+              </a>
+              <h4>of the Devil</h4>
+              <div class="project-topline">
+                <span class="status">Translation · Implementation</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/deGronn/of-the-devil-jp" target="_blank" rel="noreferrer">Localization Project ↗</a>
+                <a href="https://store.steampowered.com/app/2739630/of_the_Devil/" target="_blank" rel="noreferrer">Steam ↗</a>
+              </div>
             </article>
 
             <article class="project-card unofficial">
-            <a class="project-image" href="https://store.steampowered.com/app/2446600/Dark_Deity_2/" target="_blank" rel="noreferrer" aria-label="Open Dark Deity 2 on Steam">
-              <img src="image/dark-deity-2.jpg" alt="Dark Deity 2 game artwork">
-            </a>
-            <h3>Dark Deity 2</h3>
-            <div class="project-topline">
-              <span class="status">Unofficial Mod</span>
-              <span class="language">English → Japanese</span>
-            </div>
-            <p>
-              Unofficial Japanese localization mod.
-            </p>
-            <p class="disclaimer">
-              This is an unofficial, fan-made localization mod and is not an official Japanese localization by the game's developer.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/deGronn/dark-deity-2-jp-unofficial" target="_blank" rel="noreferrer">Localization Project ↗</a>
-            </div>
+              <a class="project-image" href="https://store.steampowered.com/app/2446600/Dark_Deity_2/" target="_blank" rel="noreferrer" aria-label="Open Dark Deity 2 on Steam">
+                <img src="image/dark-deity-2.jpg" alt="Dark Deity 2 game artwork" width="616" height="353" loading="lazy" decoding="async">
+              </a>
+              <h4>Dark Deity 2</h4>
+              <div class="project-topline">
+                <span class="status">Translation · Implementation</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/deGronn/dark-deity-2-jp-unofficial" target="_blank" rel="noreferrer">Localization Project ↗</a>
+                <a href="https://store.steampowered.com/app/2446600/Dark_Deity_2/" target="_blank" rel="noreferrer">Steam ↗</a>
+              </div>
             </article>
 
             <article class="project-card unofficial">
-            <a class="project-image" href="https://store.steampowered.com/app/2443110/South_Scrimshaw_Part_One/" target="_blank" rel="noreferrer" aria-label="Open South Scrimshaw, Part One on Steam">
-              <img src="image/south-scrimshaw-part-one.jpg" alt="South Scrimshaw, Part One game artwork">
-            </a>
-            <h3>South Scrimshaw, Part One</h3>
-            <div class="project-topline">
-              <span class="status">Unofficial Mod</span>
-              <span class="language">English → Japanese</span>
-            </div>
-            <p>
-              Unofficial Japanese localization mod.
-            </p>
-            <p class="disclaimer">
-              This is an unofficial, fan-made localization mod and is not an official Japanese localization by the game's developer.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/deGronn/south-scrimshaw-part-one-jp" target="_blank" rel="noreferrer">Localization Project ↗</a>
-            </div>
+              <a class="project-image" href="https://store.steampowered.com/app/2443110/South_Scrimshaw_Part_One/" target="_blank" rel="noreferrer" aria-label="Open South Scrimshaw, Part One on Steam">
+                <img src="image/south-scrimshaw-part-one.jpg" alt="South Scrimshaw, Part One game artwork" width="616" height="353" loading="lazy" decoding="async">
+              </a>
+              <h4>South Scrimshaw, Part One</h4>
+              <div class="project-topline">
+                <span class="status">Translation · Implementation</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/deGronn/south-scrimshaw-part-one-jp" target="_blank" rel="noreferrer">Localization Project ↗</a>
+                <a href="https://store.steampowered.com/app/2443110/South_Scrimshaw_Part_One/" target="_blank" rel="noreferrer">Steam ↗</a>
+              </div>
             </article>
           </div>
         </div>
@@ -150,33 +158,30 @@
     <section class="section" id="developers">
       <div class="section-kicker">For Developers</div>
       <div class="content-wide">
-        <h2>For Developers</h2>
+        <h2>Working Together</h2>
         <p class="lead">
-          If you are considering Japanese localization for your game, feel free to get in touch.
+          If you're considering Japanese localization for your game, feel free to get in touch.
         </p>
         <p>
-          Send me some information about your game and what you would like help with. I will take a look at
-          the game and the scope of the localization. If it is a project I would like to help with and the scope
-          is something I can reasonably handle, I can help with the Japanese localization on a volunteer basis.
+          Tell me about your game and what you'd like help with. I'll look at the game and the scope of the work,
+          and if it's a good fit, I can help with the Japanese localization as a volunteer.
         </p>
         <p>
-          During translation, I may ask about context, character details, or other information that cannot be
-          determined from the source text alone when necessary.
+          When needed, I may ask about context, characters, or anything else that isn't clear from the source text alone.
         </p>
         <p>
-          Whenever possible, I would also like to check the translated Japanese text in the game itself to make
-          sure there are no problems with context, text display, UI, or other localization-related elements.
+          Whenever possible, I'd also like to check the Japanese text in the game itself to make sure there are
+          no problems with context, text display, UI, or other localization-related elements.
         </p>
 
         <div class="services-grid">
           <article class="service-card">
             <h3>Translation</h3>
             <ul>
-              <li>Dialogue, narrative text, and narration</li>
+              <li>Dialogue and narration</li>
               <li>UI text</li>
               <li>Items, skills, descriptions, and similar text</li>
               <li>Steam store pages and other game-related text</li>
-              <li>Terminology and character voice consistency</li>
             </ul>
           </article>
 
@@ -186,7 +191,7 @@
               <li>Reviewing and editing existing Japanese translations</li>
               <li>Checking Japanese for naturalness and contextual accuracy</li>
               <li>Checking terminology and character voice consistency</li>
-              <li>Reviewing and editing Japanese produced using machine translation or AI translation</li>
+              <li>Reviewing and editing machine- or AI-translated Japanese</li>
             </ul>
           </article>
 
@@ -200,47 +205,44 @@
             </ul>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section class="section" id="volunteer">
-      <div class="section-kicker">Volunteer Localization</div>
-      <div class="content-wide">
-        <h2>About My Volunteer Localization</h2>
-        <p>This is a personal volunteer activity, not a commercial translation service.</p>
-        <p>
-          I genuinely love games and want to support the people who make them. If I can help a game I care about
-          reach more players in Japan, I'm happy to contribute through Japanese localization.
-        </p>
-        <p>For games that I have reviewed and would like to help localize, I do not charge a localization fee.</p>
-        <p>
-          Commercial games are welcome. The game does not need to be distributed on Steam, and I am open to both
-          games currently in development and games that have already been released.
-        </p>
-        <p>
-          If your game already has a Japanese localization, I may also be able to help review and improve the existing translation.
-        </p>
-        <p>I do not limit myself to any particular genre. However, I cannot accept every project or request.</p>
-        <p>Credit is optional.</p>
+        <div class="volunteer" id="volunteer">
+          <h3>How I Volunteer</h3>
+          <p>
+            I genuinely love games and want to support the people who make them. If I can help a game I care about
+            reach more players in Japan, I'm happy to contribute through Japanese localization.
+          </p>
+          <ul class="terms-list">
+            <li>This is a personal volunteer activity, not a commercial translation service. I don't charge for the projects I take on.</li>
+            <li>Commercial games are welcome, whether they're in development or already released. They don't need to be on Steam.</li>
+            <li>If your game already has a Japanese localization, I may also be able to help review and improve it.</li>
+            <li>I'm open to any genre, but I can't take on every request.</li>
+            <li>Crediting me is optional.</li>
+          </ul>
+        </div>
+
+        <div class="cta">
+          <a class="button" href="https://x.com/deGron_" target="_blank" rel="noreferrer">Contact me on X ↗</a>
+          <a class="cta-secondary" href="#contact">Other ways to reach me</a>
+        </div>
       </div>
     </section>
 
     <section class="section contact-section" id="contact">
       <div class="section-kicker">Contact</div>
       <div class="content-wide">
-        <h2>Contact</h2>
-        <p class="lead">If you would like to talk about Japanese localization for your game, feel free to contact me.</p>
-        <p>I primarily use X for communication.</p>
+        <h2>Get in Touch</h2>
+        <p class="lead">X is the best way to reach me, but any of the channels below works.</p>
 
         <div class="contact-links">
           <a href="https://x.com/deGron_" target="_blank" rel="noreferrer">
             <span>X / Twitter</span>
             <strong>@deGron_ ↗</strong>
           </a>
-          <a href="mailto:degron1200@gmail.com">
+          <div class="contact-item">
             <span>Email</span>
-            <strong>degron1200@gmail.com ↗</strong>
-          </a>
+            <strong>degron1200 [at] gmail.com</strong>
+          </div>
           <a href="https://steamcommunity.com/id/deGronn/" target="_blank" rel="noreferrer">
             <span>Steam</span>
             <strong>deGronn ↗</strong>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://degronn.github.io/sitemap.xml
