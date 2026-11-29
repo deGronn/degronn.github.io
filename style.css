@@ -389,6 +389,7 @@ p {
 }
 
 .volunteer {
+  scroll-margin-top: 40px;
   margin-top: 64px;
   padding-top: 52px;
   border-top: 1px solid var(--line);
