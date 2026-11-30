@@ -410,6 +410,15 @@ p {
   margin-top: 0.7rem;
 }
 
+.cta-lead {
+  margin: 44px 0 0;
+  font-weight: 700;
+}
+
+.cta-lead + .cta {
+  margin-top: 18px;
+}
+
 .cta {
   display: flex;
   flex-wrap: wrap;
