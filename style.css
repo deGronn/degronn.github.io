@@ -506,7 +506,9 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 26px;
-  margin: 20px 26px 24px;
+  /* Pin the links to the card bottom so they line up across a row */
+  margin: auto 26px 24px;
+  padding-top: 20px;
 }
 
 .project-links a {
