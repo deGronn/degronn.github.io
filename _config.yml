@@ -1,3 +1,4 @@
-# Keep the internal design spec out of the published site
+# Keep internal files out of the published site
 exclude:
   - DESIGN.md
+  - tools

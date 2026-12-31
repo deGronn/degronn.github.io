@@ -1,6 +1,6 @@
 /* Design rules are documented in DESIGN.md. Use the tokens below; don't add in-between values. */
 
-/* Fonts: SIL Open Font License 1.1 (Playfair Display, Source Serif 4) */
+/* Fonts: SIL Open Font License 1.1 (Playfair Display, Source Serif 4, Zen Old Mincho) */
 @font-face {
   font-family: "Playfair Display";
   font-style: normal;
@@ -15,6 +15,24 @@
   font-weight: 400 700;
   font-display: swap;
   src: url("fonts/source-serif-4-latin.woff2") format("woff2");
+}
+
+/* Only the characters used on the site: run tools/subset_fonts.py after adding Japanese text.
+   SemiBold serves as the regular weight, because thinner Mincho fades on the dark background */
+@font-face {
+  font-family: "Zen Old Mincho";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/zen-old-mincho-semibold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Zen Old Mincho";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/zen-old-mincho-bold.woff2") format("woff2");
 }
 
 /* ---------- Tokens ---------- */
@@ -77,7 +95,7 @@
   --motion: 0.2s ease;
 
   /* Fonts */
-  --serif-ja: "Yu Mincho", YuMincho, "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  --serif-ja: "Zen Old Mincho", "Yu Mincho", YuMincho, "Hiragino Mincho ProN", "Noto Serif JP", serif;
   --font-body: "Source Serif 4", var(--serif-ja);
   --font-heading: "Playfair Display", var(--serif-ja);
 }
@@ -85,6 +103,7 @@
 /* Typesetting that depends on the language of the text */
 :root,
 :lang(en) {
+  --type-label: var(--type-footnote);
   --leading-heading: 1.25;
   --leading-lead: 1.6;
   --leading-body: 1.647;
@@ -94,6 +113,7 @@
 }
 
 :lang(ja) {
+  --type-label: var(--type-body);
   --leading-heading: 1.4;
   --leading-lead: 1.8;
   --leading-body: 1.882;
@@ -213,7 +233,7 @@ a:hover {
 .contact-links span,
 .secondary-links span {
   color: var(--muted);
-  font-size: var(--type-footnote);
+  font-size: var(--type-label);
   font-weight: var(--weight-strong);
   line-height: var(--leading-small);
   letter-spacing: var(--tracking-label);
@@ -371,6 +391,7 @@ a:hover {
   gap: var(--space-16);
   margin-bottom: var(--space-16);
   color: var(--gold);
+  font-family: var(--font-body);
 }
 
 .section-kicker::after {
